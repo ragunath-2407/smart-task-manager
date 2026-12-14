@@ -1,0 +1,6 @@
+{
+  "name": "Smart Task Manager",
+  "description": "Smart Task Manager built with HTML5, CSS3, Vanilla JavaScript, and localStorage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
